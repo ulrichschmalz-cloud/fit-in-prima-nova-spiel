@@ -1,64 +1,77 @@
-[README.md](https://github.com/user-attachments/files/36895091/README.md)
-# Janus – Zwei Blicke auf Rom
+# Fit in Prima Nova
 
-Ein Lernspiel in sieben Levels zum Lateinbuch „prima.nova“, Lektion 11 bis 21 und „Differenziert üben“ I bis III. Gedacht für Klasse 7, Gymnasium Baden-Württemberg.
+Übungshefte und kurze Online-Übungen zu den Lektionen 11 bis 21 und zu den drei Doppelseiten „Differenziert üben“ des Lateinbuchs „prima.nova“. Gedacht für Klasse 7, Gymnasium Baden-Württemberg.
 
-**Hier geht es los:** https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/
+**Hier geht es los:** https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/
 
-## Darum geht es
+## Aus der Geschichte Roms
 
-Der Gott Janus hat zwei Gesichter. Er schickt dich durch sieben Zeiten Roms, und zwar als eine von vier Figuren:
+| Lektion | Thema | Grammatik | Online üben | Übungsheft |
+|---|---|---|---|---|
+| 11 | Romulus und Remus | Perfekt mit -v- und -u- | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l11.html) | [PDF](lektion11-uebungsheft.pdf) |
+| 12 | Horatius Cocles und Cloelia | AcI, Infinitiv Perfekt | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l12.html) | [PDF](lektion12-uebungsheft.pdf) |
+| 13 | Rom wirft den König raus | Adjektive der a-/o-Deklination | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l13.html) | [PDF](lektion13-uebungsheft.pdf) |
+| 14 | Hannibal ante portas | Perfekt mit -s- und Dehnung, Pronomen | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l14.html) | [PDF](lektion14-uebungsheft.pdf) |
+| 15 | Scipio und Cornelia | Relativpronomen, Relativsatz | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l15.html) | [PDF](lektion15-uebungsheft.pdf) |
+| 16 | Cicero in Gefahr | is, ea, id, Perfekt mit Verdopplung | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l16.html) | [PDF](lektion16-uebungsheft.pdf) |
+| 17 | Cäsar und Kleopatra | Adjektive der 3. Deklination | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l17.html) | [PDF](lektion17-uebungsheft.pdf) |
 
-- **Claudia**, Tochter eines Senators
-- **Marcus**, Sohn eines Bäckers
-- **Chloe**, Sklavin aus Griechenland
-- **Hanno**, Sohn eines Händlers aus Karthago
+## Abenteuerliche Reisen
 
-Alle vier erleben dasselbe und sehen doch etwas anderes. In jedem Level wechselst du einmal die Perspektive.
+| Lektion | Thema | Grammatik | Online üben | Übungsheft |
+|---|---|---|---|---|
+| 18 | Cäsia ist verschwunden | AcI: gleichzeitig oder vorher | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l18.html) | [PDF](lektion18-uebungsheft.pdf) |
+| 19 | Auf der Spur der Entführer | Pronomen im AcI | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l19.html) | [PDF](lektion19-uebungsheft.pdf) |
+| 20 | Piraten an Bord! | Imperfekt | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l20.html) | [PDF](lektion20-uebungsheft.pdf) |
+| 21 | Ein glückliches Ende? | ire, Adjektive wie celer und fortis | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/l21.html) | [PDF](lektion21-uebungsheft.pdf) |
 
-## Die Levels
+## Differenziert üben
 
-| Level | Thema | Buch | Sprache |
-|---|---|---|---|
-| [1](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level1) | Brot und Spiele | Differenziert üben I und II | Kasus, Dativ, velle |
-| [2](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level2) | Der Sprung über die Mauer | Lektion 11 | Perfekt mit -v- und -u- |
-| [3](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level3) | Der König muss weg | Lektion 12, 13, Differenziert üben III | AcI, Adjektive |
-| [4](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level4) | Elefanten vor dem Tor | Lektion 14, 15 | Perfekt mit -s- und Dehnung, Relativpronomen |
-| [5](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level5) | Macht und Worte | Lektion 16, 17 | is, ea, id, Verdopplung, Adjektive |
-| [6](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level6) | Verschwunden! | Lektion 18 bis 20 | AcI mit Pronomen, Imperfekt |
-| [7](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/#level7) | Triumph! | Lektion 21, Wiederholung | ire, alles gemischt |
+Hier gibt es zusätzlich eine Etappe mit drei Levels zum Aussuchen.
 
-## Regeln
+| Teil | Thema | Grammatik | Online üben | Übungsheft |
+|---|---|---|---|---|
+| I (S. 28–29) | Der Löwe und sein Freund | Präsens, Nominativ, Akkusativ, Ablativ | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/d1.html) | [PDF](differenziert1-uebungsheft.pdf) |
+| II (S. 52–53) | Im Amphitheater | Dativ, Genitiv, velle | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/d2.html) | [PDF](differenziert2-uebungsheft.pdf) |
+| III (S. 84–85) | Neun Bücher für den König | Perfekt, AcI, Relativsatz | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/d3.html) | [PDF](differenziert3-uebungsheft.pdf) |
 
-1. Wähle eine Figur. Du kannst später wechseln.
-2. Jedes Level hat 12 kurze Aufgaben: Sprache, Wissen und Perspektive.
-3. Mit **9 richtigen (75 %)** öffnet sich das nächste Tor.
-4. Merke dir die Losung. Mit ihr spielst du auch an einem anderen Gerät weiter.
-5. Am Ende wartet eine Urkunde.
+## Das Spiel dazu
 
-## Dateien
+**Janus – Zwei Blicke auf Rom:** sieben Levels, vier Figuren. Das Spiel liegt in einem eigenen Repository: [Spiel starten](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/)
 
-- **index.html**: das Spiel
-- **janus-spielheft.pdf**: Spielheft zum Ausdrucken, mit Brettspiel, Karten und QR-Codes
-- **janus-praesentation.pptx**: Präsentation, in der man eine Figur wählt und die Perspektive anklickt
-- **README.md**: diese Übersicht
+## So lernst du damit
 
-Das Heft für Lehrkräfte mit Lösungen und Losungen liegt absichtlich nicht hier.
+1. Drucke das Übungsheft aus und lege dein Lateinbuch daneben.
+2. Mache **eine Etappe** am Tag. Das dauert etwa 10 Minuten.
+3. Setze den Haken im Plan. Dann ist Pause.
+4. Scanne einen QR-Code im Heft, wenn du lieber am Handy weiterübst. Eine Runde dauert 2 bis 4 Minuten.
+
+Online gibt es zu jeder Lektion Karteikarten, Paare finden, Formen-Quiz, Satz-Detektiv, Satz-Baukasten und Wörter-Check. Dazu kommt eine Info-Karte mit drei Fragen.
 
 ## Auf GitHub einrichten
 
-1. Ein neues, öffentliches Repository mit dem genauen Namen **fit-in-prima-nova-spiel** anlegen, alles kleingeschrieben. Bei einem anderen Namen stimmen die QR-Codes nicht.
-2. Das ZIP-Paket entpacken und die vier Dateien ohne Unterordner hochladen.
+1. Ein neues, öffentliches Repository mit dem genauen Namen **fit-in-prima-nova** anlegen. Bei einem anderen Namen stimmen die QR-Codes nicht.
+2. Das ZIP-Paket entpacken. „Add file“ und „Upload files“ wählen, alle Dateien ohne Unterordner hineinziehen und „Commit changes“ anklicken.
 3. „Settings“ und dann „Pages“ öffnen. Branch **main** und Ordner **/ (root)** wählen, dann „Save“.
-4. Ein paar Minuten warten und einen QR-Code testen.
+4. Ein paar Minuten warten, die Startseite öffnen und einen QR-Code testen.
 
-Die Übungslinks im Spiel führen zum Repository [fit-in-prima-nova](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/).
+**Lektionen ergänzen:** Neue Dateien in dasselbe Repository hochladen, wieder ohne Unterordner. **index.html** und **README.md** werden dabei durch die neue Fassung ersetzt, alle anderen Dateien bleiben unverändert.
+
+## Dateien
+
+- **index.html**: Startseite mit allen Lektionen
+- **l11.html** bis **l21.html**: Online-Übungen, je Lektion eine Datei
+- **d1.html** bis **d3.html**: Online-Übungen zu „Differenziert üben“
+- **lektion11-uebungsheft.pdf** bis **lektion21-uebungsheft.pdf** und **differenziert1-uebungsheft.pdf** bis **differenziert3-uebungsheft.pdf**: Hefte zum Ausdrucken
+- **README.md**: diese Übersicht
+
+Die Lösungshefte liegen absichtlich nicht hier. Sie werden getrennt weitergegeben.
 
 ## Hinweise
 
-- **Datenschutz:** Spielstand und Tagebuch bleiben im Browser des eigenen Geräts. Das Spiel braucht keine Anmeldung und sendet keine Eingaben. Die Seite selbst liegt bei GitHub.
-- **Texte und Bilder:** Eigene Texte und Zeichnungen. Buchtexte sind nicht abgedruckt.
-- **Links:** Kinderzeitmaschine, Klexikon und Planet Wissen. Für ihre Inhalte sind die Anbieter verantwortlich.
+- **Datenschutz:** Der Lernfortschritt bleibt im Browser des eigenen Geräts. Die Übungen brauchen keine Anmeldung und senden keine Eingaben. Die Seiten selbst liegen bei GitHub.
+- **Texte:** Die Übungstexte sind neu geschrieben. Die Buchtexte sind nicht abgedruckt, die Hefte nennen nur Seite und Zeile.
+- **Links:** Weiterführende Seiten sind Kinderzeitmaschine, Klexikon und Planet Wissen. Für ihre Inhalte sind die Anbieter verantwortlich.
 - **Schriften:** Andika, Cinzel und Caveat (SIL Open Font License).
 
 Ulrich Schmalz, StD
